@@ -4,8 +4,7 @@ Here you will find all the pages for th weekly logs I write.
 
 [Week 1 - 09/09](#w1)
 
-
-<a href="w1"></a>
+<a name="w1"></a>
 ## Week 1 (09/09)
 
 On this first week, I made myself familiar with the project, and I configured it to be able to run it locally. I could have stayed with running it entirely from the Computer Engineering server, but being able to run it locally has several advantages:
