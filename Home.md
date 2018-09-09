@@ -1,7 +1,17 @@
 Welcome to the GASAL2 wiki!
 
-I am Jonathan LEVY, a Master student at Delft University of Technology. I am currently working on GASAL2 as an Extra Project with the Computer Engineering Department, to help expand the library and improve it on various points.
+I am Jonathan LEVY, a Master student at Delft University of Technology. I am currently working on GASAL2 as an Extra Project with the Computer Engineering Department, to help expand the library and improve it on various points. 
+
+## Roadmap
+
+My roadmap is currently on paper, I will post it here as soon as possible. Note that the various points I was asked to improve can be done in any order.
+
+## Progress
 
 You can find my past and current progress in the [[Weekly Logs|Logs]] page.
 
+## I am interested in running GASAL2. Is there any information here ?
+
 If you are looking after how to use GASAL2, I would advise you to go to the [author's own repository](https://github.com/nahmedraja/GASAL2), and check the original README file.
+
+
