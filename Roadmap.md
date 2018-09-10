@@ -1,7 +1,8 @@
 Here is the roadmap of this project. It consists in 6 independent points that can be addressed in any order. 
 
-Finished points are in bold.
-The point I am currently working on is in red.
+Finished points are in **bold**.
+
+The point I am currently working on is in _italic_.
 
 1. **For overlapping CPU and GPU execution in GASAL2, memory is allocated on the CPU using cudaMallocHost() API function and deallocated using cudaFreeHost() . These functions are time expensive. Therefore, the user has to guess the largest possible memory used and allocate it once at the start of the program. If the actual memory used goes above the allocation, GASAL2 forces the program to exit. This is annoying sometimes. GASAL2.5 shall seamlessly allocate more memory if more memory is used, hence, the user does not have to worry about the memory size to be allocated at the beginning of the program. The concept is similar to C++ vector. [Done]**
 2. GASAL2 computes the full dynamic programming (DP) matrix. In many situation banded alignments are much faster in which only a band of cells along the main diagonal of the DP matrix are computed. This extension will substantially improve the performance of GASAL2.
