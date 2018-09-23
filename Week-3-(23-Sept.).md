@@ -1,0 +1,10 @@
+During this week, I began to look up some documentation about banded programming, but after some discussion about it with Nauman, we agreed on delaying it for some time, so that he could send me the first program he wrote for CPU. This would help the future development of the banded programming kernel.
+
+In the meantime, I implemented the new feature of reverse-complementing in a new CUDA kernel.
+
+- First, I devised a markup for the test program to explicitly refer some sequences as to be reversed, complemented, or reverse-complemented. This allows to demonstrate and test the library functionality.
+- I added 4 fields in the `gpu_storage` structure to store the operation to run on the sequence. Each field is an array of size **"number of sequences"**, and every slot of the array specify the operation. (4 fields: target, query, both for host and device memory).
+- I created a function `gasal_fill_op` which purpose is to fill these fields. This is to avoid manipulating these fields from outside the library, so that we can control what kind of operation is specified (for example, if an unspecified operation is filled, GASAL can see it and raise a warning or an error).
+- I designed a new kernel, dedicated to the reverse-complement feature. This kernel operates directly between the packing and the alignment kernels, so it runs on packed sequences. In this kernel, a lot of bitwise operations are done to reverse the sequences without moving the N's at the end. Hence, reversing the sequence only reverse non-N bases. The complementation is straightforward.
+
+Up to now, the feature is implemented only for the `query` sequences in the kernel, put adding it for `target` is only a matter of duplication. Plus, the code should be a bit cleaned up and commented to allow better sustainability without compromising the performance.
