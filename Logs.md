@@ -9,3 +9,5 @@ Here you will find all the pages for th weekly logs I write.
 [[Week 3 - 23/09|Week 3 (23 Sept.)]]
 
 [[Week 4 - 30/09|Week 4 (30 Sept.)]]
+
+[[Week 5 - 07/10|Week 5 (7 Oct.)]]
