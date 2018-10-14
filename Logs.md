@@ -12,4 +12,4 @@ Here you will find all the pages for th weekly logs I write.
 
 [[Week 5 - 07/10|Week 5 (7 Oct.)]]
 
-[[Week 6 - 07/10|Week 6 (14 Oct.)]]
+[[Week 6 - 14/10|Week 6 (14 Oct.)]]
