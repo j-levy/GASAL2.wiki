@@ -15,3 +15,5 @@ Here you will find all the pages for th weekly logs I write.
 [[Week 6 - 14/10|Week 6 (14 Oct.)]]
 
 [[Week 7 - 21/10|Week 7 (21 Oct.)]]
+
+[[Week 8 - 28/10|Week 8 (28 Oct.)]]
