@@ -10,4 +10,4 @@ The point I am currently working on is in *italic*.
 4. ~~To achieve more performance, the library requires that the length of input sequences is always a multiple of 8. This requirement sometimes result in loss of performance at the user end. GASAL2.5 shall be able to run with any sequence length at nearly full speed.~~ [Dropped]
 5. **There are several different kinds of semi-global alignments. Currently GASAL2 implements only one. GASAL2.5 shall have some other types of semi-global alignment which are common in DNA analysis. [Done]**
 6. **Clean up the project, split files and name them in a meaningful way [Done]** (optional: add some interfaces to manipulate the data structure and write full-featured documentation)
-7. Some minor extensions like reporting the second best alignment along with the best alignment and dealing with packed input sequences shall be implemented.
+7. **Some minor extensions like reporting the second best alignment along with the best alignment and dealing with packed input sequences shall be implemented.[Done]**
