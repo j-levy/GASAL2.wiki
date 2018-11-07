@@ -9,5 +9,6 @@ The point I am currently working on is in *italic*.
 3. **The library in its current form aligns the sequences as provided by the user. In many situations some of the sequences have to be reverse complemented. The impact of the added functionality should be minimal on library performance. [Done]**
 4. ~~To achieve more performance, the library requires that the length of input sequences is always a multiple of 8. This requirement sometimes result in loss of performance at the user end. GASAL2.5 shall be able to run with any sequence length at nearly full speed.~~ [Dropped]
 5. **There are several different kinds of semi-global alignments. Currently GASAL2 implements only one. GASAL2.5 shall have some other types of semi-global alignment which are common in DNA analysis. [Done]**
-6. **Clean up the project, split files and name them in a meaningful way [Done]** (optional: add some interfaces to manipulate the data structure and write full-featured documentation)
-7. **Some minor extensions like reporting the second best alignment along with the best alignment and dealing with packed input sequences shall be implemented.[Done]**
+6. **Some minor extensions like reporting the second best alignment along with the best alignment and dealing with packed input sequences shall be implemented.[Done]**
+7. (Additional personal goal) **Clean up the project, split files and name them in a meaningful way [Done]** (optional: add some interfaces to manipulate the data structure and write full-featured documentation)
+8. (Additional personal goal) Take a look at the CUDA API to determine kernel launch parameters (block size, etc.) at runtime.
