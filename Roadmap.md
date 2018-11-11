@@ -11,4 +11,4 @@ The point I am currently working on is in *italic*.
 5. **There are several different kinds of semi-global alignments. Currently GASAL2 implements only one. GASAL2.5 shall have some other types of semi-global alignment which are common in DNA analysis. [Done]**
 6. **Some minor extensions like reporting the second best alignment along with the best alignment and dealing with packed input sequences shall be implemented.[Done]**
 7. (Additional personal goal) **Clean up the project, split files and name them in a meaningful way [Done]** (optional: add some interfaces to manipulate the data structure and write full-featured documentation)
-8. (Additional personal goal) Take a look at the CUDA API to determine kernel launch parameters (block size, etc.) at runtime.
+8. (Additional personal goal) ~~Take a look at the CUDA API to determine kernel launch parameters (block size, etc.) at runtime.~~ [Doesn't produce good results because of kernel occupancy]
