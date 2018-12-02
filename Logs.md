@@ -25,3 +25,5 @@ Here you will find all the pages for th weekly logs I write.
 [[Week 11 - 18/11|Week 11 (18 Nov.)]]
 
 [[Week 12 - 26/11|Week 12 (26 Nov.)]]
+
+[[Week 13 - 02/12|Week 13 (2 Dec.)]]
